@@ -27,6 +27,6 @@ class Moody < Formula
   end
 
   test do
-    system "#{bin}/moody", "--version"
+    system bin/"moody", "--version"
   end
 end
