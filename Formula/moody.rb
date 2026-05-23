@@ -5,13 +5,13 @@
 class Moody < Formula
   desc "Your MacBook has feelings"
   homepage "https://github.com/dinakars777/moody"
-  version "1.5.0"
+  version "1.5.1"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/dinakars777/moody/releases/download/v1.5.0/moody_1.5.0_darwin_arm64.tar.gz"
-    sha256 "54cbf827e5086ccef95c22217ed575e43a1c4b5e1f07263b2569f026b2500fe1"
+    url "https://github.com/dinakars777/moody/releases/download/v1.5.1/moody_1.5.1_darwin_arm64.tar.gz"
+    sha256 "8c795ce34f1f9ce3a09b7e114321be75c0380be499fcd745a314801f090b9652"
 
     define_method(:install) do
       bin.install "moody"
